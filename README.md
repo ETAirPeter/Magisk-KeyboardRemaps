@@ -1,14 +1,14 @@
-# Shoulda [![Gem Version][version-badge]][rubygems] [![Build Status][github-actions-badge]][github-actions] [![Total Downloads][downloads-total]][rubygems] [![Downloads][downloads-badge]][rubygems]
+# Magisk-KeyboardRemaps
 
-[version-badge]: https://img.shields.io/gem/v/shoulda.svg
-[rubygems]: https://rubygems.org/gems/shoulda
-[github-actions-badge]: https://img.shields.io/github/actions/workflow/status/thoughtbot/shoulda/ci.yml?branch=main
-[github-actions]: https://github.com/thoughtbot/shoulda/actions
-[downloads-total]: https://img.shields.io/gem/dt/shoulda.svg
-[downloads-badge]: https://img.shields.io/gem/dtv/shoulda.svg
-[downloads-badge]: https://img.shields.io/gem/dtv/shoulda.svg
+[version-badge]: https://img.shields.io/gem/v/Magisk-KeyboardRemaps.svg
+[rubygems]: https://rubygems.org/gems/Magisk-KeyboardRemaps
+[github-actions-badge]: https://img.shields.io/github/actions/workflow/status/thoughtbot/Magisk-KeyboardRemaps/ci.yml?branch=main
+[github-actions]: https://github.com/thoughtbot/Magisk-KeyboardRemaps/actions
+[downloads-total]: https://img.shields.io/gem/dt/Magisk-KeyboardRemaps.svg
+[downloads-badge]: https://img.shields.io/gem/dtv/Magisk-KeyboardRemaps.svg
+[downloads-badge]: https://img.shields.io/gem/dtv/Magisk-KeyboardRemaps.svg
 
-Shoulda helps you write more understandable, maintainable Rails-specific tests
+Magisk-KeyboardRemaps helps you write more understandable, maintainable Rails-specific tests
 under Minitest and Test::Unit.
 
 ## Quick links
@@ -19,14 +19,14 @@ under Minitest and Test::Unit.
 
 ## Overview
 
-As an umbrella gem, the `shoulda` gem doesn't contain any code of its own but
+As an umbrella gem, the `Magisk-KeyboardRemaps` gem doesn't contain any code of its own but
 rather brings in behavior from two other gems:
 
-* [Shoulda Context]
-* [Shoulda Matchers]
+* [Magisk-KeyboardRemaps Context]
+* [Magisk-KeyboardRemaps Matchers]
 
-[Shoulda Context]: https://github.com/thoughtbot/shoulda-context
-[Shoulda Matchers]: https://github.com/thoughtbot/shoulda-matchers
+[Magisk-KeyboardRemaps Context]: https://github.com/thoughtbot/Magisk-KeyboardRemaps-context
+[Magisk-KeyboardRemaps Matchers]: https://github.com/thoughtbot/Magisk-KeyboardRemaps-matchers
 
 For instance:
 
@@ -53,27 +53,27 @@ class UserTest < ActiveSupport::TestCase
 end
 ```
 
-Here, the `context` and `should` methods come from Shoulda Context; matchers
-(e.g. `have_many`, `allow_value`) come from Shoulda Matchers.
+Here, the `context` and `should` methods come from Magisk-KeyboardRemaps Context; matchers
+(e.g. `have_many`, `allow_value`) come from Magisk-KeyboardRemaps Matchers.
 
 See the READMEs for these projects for more information.
 
 ## Compatibility
 
-Shoulda is tested and supported against Ruby 3.0+, Rails 6.1+, RSpec 3.x,
+Magisk-KeyboardRemaps is tested and supported against Ruby 3.0+, Rails 6.1+, RSpec 3.x,
 Minitest 4.x, and Test::Unit 3.x.
 
 - For Ruby < 3 and Rails < 6.1 compatibility, please use [v4.0.0][v4.0.0].
 
-[v4.0.0]: https://github.com/thoughtbot/shoulda-matchers/tree/v4.0.0
+[v4.0.0]: https://github.com/thoughtbot/Magisk-KeyboardRemaps-matchers/tree/v4.0.0
 
 ## Versioning
 
-Shoulda follows Semantic Versioning 2.0 as defined at <http://semver.org>.
+Magisk-KeyboardRemaps follows Semantic Versioning 2.0 as defined at <http://semver.org>.
 
 ## Team
 
-Shoulda is currently maintained by [Pedro Paiva][VSPPedro]. Previous maintainers
+Magisk-KeyboardRemaps is currently maintained by [Pedro Paiva][VSPPedro]. Previous maintainers
 include [Elliot Winkler][mcmire], [Jason Draper][drapergeek], [Gabe
 Berke-Williams][gabebw], [Ryan McGeary][rmm5t], [Joe Ferris][jferris], [Dan
 Croaky][croaky], and [Tammer Saleh][tammersaleh].
@@ -89,7 +89,7 @@ Croaky][croaky], and [Tammer Saleh][tammersaleh].
 
 ## Copyright/License
 
-Shoulda is copyright © Tammer Saleh and [thoughtbot,
+Magisk-KeyboardRemaps is copyright © Tammer Saleh and [thoughtbot,
 inc][thoughtbot-website]. It is free and opensource software and may be
 redistributed under the terms specified in the [LICENSE](LICENSE) file.
 
